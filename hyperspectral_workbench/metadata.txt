@@ -1,0 +1,19 @@
+[general]
+name=Hyperspectral Workbench
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Inspect, preprocess, map and export hyperspectral raster cubes.
+version=1.0.0
+author=Mr. Akmaul Hoque, Dr. Manish Kumar Naskar, and Dr. Debashis Chakraborty
+email=akmaulhoque41@gmail.com
+repository=https://github.com/AkmaulHoque/Hyperspectral-Workbench
+tracker=https://github.com/AkmaulHoque/Hyperspectral-Workbench/issues
+homepage=https://github.com/AkmaulHoque/Hyperspectral-Workbench
+about=Stack rasters on a common grid, explore spectral metadata and profiles, extract polygon spectra, preprocess cubes, calculate vegetation indices, perform PCA, classify with Spectral Angle Mapper, and estimate endmember fractions. Includes a synthetic demonstration scene.
+category=Raster
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=True
+supportsQt6=True
+changelog=1.0.0 - Includes Layer Stack, scoped polygon enums for Qt 6 compatibility, and developer contact information.
